@@ -1,0 +1,50 @@
+# Dificultades
+
+## 2026-12-26 · Git no resolvía github.com
+
+**Problema**
+
+La terminal aislada no pudo subir los commits a GitHub.
+
+**Causa observada**
+
+La conexión falló al resolver el dominio desde ese entorno.
+
+**Solución**
+
+Se repitió el `git push` con acceso de red autorizado. La subida terminó correctamente. GitHub Desktop queda como alternativa si la terminal sigue bloqueada.
+
+## 2026-12-26 · GitHub Pages estaba deshabilitado
+
+**Problema**
+
+La URL pública devolvía 404.
+
+**Causa comprobada**
+
+El repositorio no tenía una fuente de publicación configurada.
+
+**Solución**
+
+Se habilitó Pages desde `main` y la raíz del repositorio. La ejecución terminó correctamente y la portada cargó.
+
+## 2026-12-26 · La portada parecía una misión espacial
+
+**Problema**
+
+La identidad visual se parecía demasiado a la referencia de NASA.
+
+**Solución**
+
+Se sustituyeron la ilustración orbital y la paleta oscura por una identidad de taller navideño. La portada ahora presenta el reto, las duplas y los datos del evento.
+
+## Plantilla
+
+### Fecha · Dificultad
+
+- Problema
+- Causa comprobada o hipótesis pendiente
+- Solución aplicada o próximo paso
+- Estado
+
+[[Inicio]]

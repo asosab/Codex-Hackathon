@@ -8,6 +8,7 @@ Vault de la landing y la bitácora pública.
 - [[Sitio público]]
 - [[Bitácora editorial]]
 - [[Publicación]]
+- [[Dificultades]]
 
 Guardar aquí únicamente información apta para publicación. Las notas del desarrollo privado pertenecen al Vault de Proyecto.
 
