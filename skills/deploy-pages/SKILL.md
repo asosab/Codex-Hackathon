@@ -1,0 +1,15 @@
+---
+name: deploy-pages
+description: Publica y verifica la landing de Codex-Hackathon en GitHub Pages. Úsala para cambios del sitio y fallos de publicación de Pages.
+---
+
+# Publicación de la landing
+
+1. Comprueba los cambios de HTML, CSS, JavaScript y las rutas relativas de la portada y `/es/`. Prueba el sitio localmente cuando el cambio afecte la interfaz.
+2. Usa la habilidad `git-commit` para guardar y subir los cambios autorizados a `main`.
+3. Pages se publica desde `main` y la raíz. Tras la subida, comprueba la ejecución de Pages y abre la URL pública cuando tengas acceso. Una subida correcta por sí sola no confirma el despliegue.
+4. Si Pages aún está construyendo, consulta el estado antes de intervenir. Si falla, registra el resultado y revisa la causa antes de cambiar la configuración.
+
+## Mejoras del proceso
+
+Registra cada fallo en `Vault/Dificultades.md` y actualiza esta habilidad con el paso que evitó o resolvió el error. Conserva los pendientes cuando no puedas verificar la solución.

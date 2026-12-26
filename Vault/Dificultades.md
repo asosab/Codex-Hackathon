@@ -14,6 +14,8 @@ La conexión falló al resolver el dominio desde ese entorno.
 
 Se repitió el `git push` con acceso de red autorizado. La subida terminó correctamente. GitHub Desktop queda como alternativa si la terminal sigue bloqueada.
 
+La corrección quedó incorporada en `skills/git-commit/SKILL.md`.
+
 ## 2026-12-26 · GitHub Pages estaba deshabilitado
 
 **Problema**
@@ -27,6 +29,8 @@ El repositorio no tenía una fuente de publicación configurada.
 **Solución**
 
 Se habilitó Pages desde `main` y la raíz del repositorio. La ejecución terminó correctamente y la portada cargó.
+
+La verificación de la publicación quedó en `skills/deploy-pages/SKILL.md`.
 
 ## 2026-12-26 · La portada parecía una misión espacial
 
