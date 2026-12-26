@@ -27,6 +27,17 @@ window.siteContent = {
 };
 window.logEntries = [
   {
+    id: "002", date: "2026-12-26", category: "preparacion",
+    translations: {
+      es: {
+        title: "Antes del reto: preparando el terreno",
+        summary: "De la primera página al espacio de trabajo que usaremos durante la hackathon.",
+        body: "Antes de salir había varias cosas por dejar listas. Armé la landing para tener a mano la información del evento y abrir una bitácora donde contar lo que vaya pasando. La idea es seguir llenándola durante la jornada, desde la llegada hasta las demos.\n\nTambién preparé el espacio del proyecto. Para ordenar las notas y las decisiones estoy usando Obsidian, con un vault para la web y otro para el código. Pasé los textos por Humanamente para que lo que publique conserve una voz cercana y fácil de leer.\n\nDejé preparado el uso de una cuenta de Gmail para gestionar los usuarios del proyecto y una VPS como parte de la infraestructura de trabajo. Aún falta conocer el reto y saber con quién haré dupla. Por ahora, lo importante es llegar con la laptop lista para ponerse a construir.",
+        category: "Preparación"
+      }
+    }
+  },
+  {
     id: "001", date: "2026-12-26", category: "inicio",
     translations: {
       es: {

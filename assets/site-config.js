@@ -1,4 +1,4 @@
-// Ruta prevista del módulo de Statetty. La portada conserva su contenido local si no está disponible.
+// Sin servicio editorial externo, la portada utiliza las entradas locales.
 window.codexSiteConfig = {
-  publicFeedUrl: "https://api.statetty.com/api/codex-hackathon/bitacora"
+  publicFeedUrl: ""
 };

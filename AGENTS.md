@@ -12,7 +12,7 @@ Antes de un proceso repetitivo, lee la habilidad correspondiente.
 
 - Commits y subidas en `skills/git-commit/SKILL.md`.
 - Publicación de la landing en `skills/deploy-pages/SKILL.md`.
-- Entrega del módulo de Statetty en `skills/deploy-statetty/SKILL.md`.
+- Entrega del servicio editorial en `skills/deploy-service/SKILL.md`. Consulta los datos del entorno únicamente en la documentación privada.
 
 Ante cada error, registra la dificultad en el Vault y mejora la habilidad del proceso que falló. Añade el diagnóstico, la corrección comprobada y cómo verificarla. Si aún no hay solución, incorpora el siguiente paso de diagnóstico y marca el pendiente. Revisa la habilidad antes de cerrar la tarea.
 

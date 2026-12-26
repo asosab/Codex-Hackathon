@@ -18,3 +18,7 @@ La entrada "Antes de salir" cuenta que ya se está recogiendo la laptop y queda 
 4. Publicar los cambios del repositorio.
 
 [[Inicio]]
+
+## 2026-12-26 · Preparación del evento
+
+La entrada 002 cuenta cómo se prepararon la landing, los vaults y las herramientas de trabajo. Se revisó con Humanamente. La publicación menciona Gmail y una VPS de forma general y omite nombres y conexiones de empresas privadas.
