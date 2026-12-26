@@ -6,9 +6,10 @@ window.siteContent = {
     headline: "Construir es<br>explorar.",
     intro: "El espacio público del Codex Hackathon. Sigue el desarrollo del proyecto, consulta las novedades y acompaña al equipo durante el evento.",
     readLog: "Leer la bitácora",
+    eventMeta: "26 DIC 2026 · 14:00 · OPENAI CODEX COMMUNITY",
     figure: "VISTA ORBITAL · ILUSTRACIÓN",
     missionTitle: "Una misión compartida",
-    missionText: "Esta página reúne la información pública del evento y el registro de decisiones, avances y próximos pasos. Los detalles de la misión se incorporarán conforme avance el equipo.",
+    missionText: "OpenAI Codex Community organiza este hackathon. Esta página reúne la información pública del evento y el registro de decisiones, avances y próximos pasos.",
     logTitle: "Registro de misión", top: "Volver arriba ↑", close: "Cerrar",
     read: "Abrir entrada", entries: "entradas", status: "Inicio"
   }
