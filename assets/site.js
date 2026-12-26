@@ -16,8 +16,7 @@ function renderLocale(code) {
   document.querySelectorAll("[data-i18n]").forEach((node) => {
     const key = node.dataset.i18n;
     const value = strings[key] ?? content.es[key];
-    if (key === "headline") node.innerHTML = value;
-    else node.textContent = value;
+    node.textContent = value;
   });
   renderEntries();
 }

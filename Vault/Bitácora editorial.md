@@ -4,7 +4,11 @@
 
 Se creó la portada inicial y la entrada de apertura. El registro público está preparado para recibir novedades del evento.
 
-Se incorporaron el horario anunciado y OpenAI Codex Community como organizadora. Las referencias personales se consultan localmente cuando una sección las necesita.
+Se incorporaron el horario y los datos del evento. El organizador indicado es Sergio Mauricio Nuñez. Las referencias personales se consultan localmente cuando una sección las necesita.
+
+## Primer post
+
+La entrada "Antes de salir" cuenta que ya se está recogiendo la laptop y queda por descubrir con quién se hará dupla. Los próximos textos se revisarán con `humanamente`.
 
 ## Publicar una entrada
 

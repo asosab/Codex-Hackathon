@@ -11,3 +11,5 @@ Mantén `local-context.md` fuera de Git y evita publicar rutas locales, contacto
 ## Notas
 
 Registra las decisiones editoriales en `Vault/Bitácora editorial.md`. Las entradas públicas se editan en `assets/content.js`.
+
+Aplica siempre la guía `humanamente` a los textos de las publicaciones de la bitácora. Usa una voz natural y conserva los hechos confirmados.
