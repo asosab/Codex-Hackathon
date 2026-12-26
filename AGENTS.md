@@ -2,6 +2,10 @@
 
 Este repositorio contiene el sitio público del evento. Publica solo información apta para la audiencia del sitio.
 
+## Git y GitHub
+
+Prioriza la línea de comandos para consultar el estado, crear commits y subir cambios a GitHub. Si el entorno aislado no resuelve `github.com`, intenta la conexión de terminal con los permisos disponibles para acceso a la red. Comprueba el resultado de la subida. Usa GitHub Desktop solo si la terminal sigue bloqueada y el usuario acepta esa alternativa.
+
 ## Referencias personales
 
 Si una sección necesita describir a Alejandro Sosa Briceño, consulta `local-context.md` cuando exista. Esa referencia local indica la ubicación del Vault personal y su fuente curricular. Selecciona solo información pertinente y pública. Si falta la fuente, evita inventar datos.
