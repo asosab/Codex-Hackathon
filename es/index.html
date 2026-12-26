@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Sitio público del Codex Hackathon. Consulta la misión y las novedades en la bitácora del evento.">
+  <meta name="theme-color" content="#171a1c">
+  <title>Codex Hackathon · Bitácora de misión</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="header wrap">
+    <a class="identity" href="#inicio" aria-label="Codex Hackathon, inicio"><span class="symbol">✳</span><span>CODEX <b>HACKATHON</b></span></a>
+    <nav aria-label="Navegación principal"><a href="#mision" data-i18n="mission">Misión</a><a href="#bitacora" data-i18n="log">Bitácora</a></nav>
+    <label class="language"><span class="sr-only">Idioma</span><select id="language"><option value="es">ES</option></select></label>
+  </header>
+  <main id="inicio">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="kicker"><span class="signal"></span><span data-i18n="eyebrow">CUADERNO DE MISIÓN / 001</span></div>
+        <h1 data-i18n="headline">Construir es<br>explorar.</h1>
+        <p data-i18n="intro">El espacio público del Codex Hackathon. Sigue el desarrollo del proyecto, consulta las novedades y acompaña al equipo durante el evento.</p>
+        <a class="cta" href="#bitacora"><span data-i18n="readLog">Leer la bitácora</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="art">
+        <img src="../assets/orbit.svg" alt="Ilustración de un planeta con órbitas y marcas de navegación">
+        <figcaption><span>FIG. 01</span><span data-i18n="figure">VISTA ORBITAL · ILUSTRACIÓN</span></figcaption>
+      </figure>
+    </section>
+    <section id="mision" class="mission">
+      <div class="wrap mission-inner">
+        <div class="section-index">01 / <span data-i18n="mission">Misión</span></div>
+        <div><h2 data-i18n="missionTitle">Una misión compartida</h2><p data-i18n="missionText">Esta página reúne la información pública del evento y el registro de decisiones, avances y próximos pasos. Los detalles de la misión se incorporarán conforme avance el equipo.</p></div>
+      </div>
+    </section>
+    <section id="bitacora" class="wrap log">
+      <div class="section-index">02 / <span data-i18n="log">Bitácora</span></div>
+      <div class="log-heading"><h2 data-i18n="logTitle">Registro de misión</h2><span id="count"></span></div>
+      <div id="entries"></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>CODEX HACKATHON</span><a href="#inicio" data-i18n="top">Volver arriba ↑</a></footer>
+  <dialog id="entry-dialog"><div id="entry-content"></div><button id="close-entry" data-i18n="close">Cerrar</button></dialog>
+  <script src="../assets/content.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>
+

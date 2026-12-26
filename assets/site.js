@@ -1,0 +1,56 @@
+const content = window.siteContent;
+const language = document.querySelector("#language");
+let locale = "es";
+for (const code of Object.keys(content)) {
+  if (code === "es") continue;
+  const option = document.createElement("option");
+  option.value = code;
+  option.textContent = code.toUpperCase();
+  language.append(option);
+}
+function renderLocale(code) {
+  locale = content[code] ? code : "es";
+  const strings = content[locale];
+  document.documentElement.lang = locale;
+  language.value = locale;
+  document.querySelectorAll("[data-i18n]").forEach((node) => {
+    const key = node.dataset.i18n;
+    const value = strings[key] ?? content.es[key];
+    if (key === "headline") node.innerHTML = value;
+    else node.textContent = value;
+  });
+  renderEntries();
+}
+function make(tag, text, className) {
+  const el = document.createElement(tag);
+  if (text) el.textContent = text;
+  if (className) el.className = className;
+  return el;
+}
+function renderEntries() {
+  const list = document.querySelector("#entries");
+  const strings = content[locale];
+  list.replaceChildren();
+  document.querySelector("#count").textContent = window.logEntries.length + " " + (strings.entries ?? content.es.entries);
+  for (const entry of window.logEntries) {
+    const copy = entry.translations[locale] || entry.translations.es;
+    if (!copy) continue;
+    const row = make("article", null, "log-row");
+    const id = make("span", "N.º " + entry.id, "entry-id");
+    const body = make("div");
+    body.append(make("span", [copy.category, entry.date].filter(Boolean).join(" · "), "entry-tag"),
+      make("h3", copy.title), make("p", copy.summary));
+    const open = make("button", "↗", "open-entry");
+    open.setAttribute("aria-label", (strings.read ?? content.es.read) + ": " + copy.title);
+    open.onclick = () => {
+      const area = document.querySelector("#entry-content");
+      area.replaceChildren(make("div", "N.º " + entry.id, "entry-tag"), make("h2", copy.title), make("p", copy.body));
+      document.querySelector("#entry-dialog").showModal();
+    };
+    row.append(id, body, open);
+    list.append(row);
+  }
+}
+language.onchange = () => renderLocale(language.value);
+document.querySelector("#close-entry").onclick = () => document.querySelector("#entry-dialog").close();
+renderLocale("es");
