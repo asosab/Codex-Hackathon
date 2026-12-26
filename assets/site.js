@@ -51,6 +51,36 @@ function renderEntries() {
     list.append(row);
   }
 }
-language.onchange = () => renderLocale(language.value);
+let requestNumber = 0;
+const localEntries = window.logEntries;
+async function loadPublicEntries(code) {
+  const url = window.codexSiteConfig && window.codexSiteConfig.publicFeedUrl;
+  const request = ++requestNumber;
+  window.logEntries = localEntries;
+  renderEntries();
+  if (!url) return;
+  try {
+    const endpoint = new URL(url, window.location.href);
+    endpoint.searchParams.set("lang", code);
+    const response = await fetch(endpoint);
+    if (!response.ok) return;
+    const data = await response.json();
+    if (request !== requestNumber || !Array.isArray(data.entries) || !data.entries.length) return;
+    const valid = data.entries.every((entry) =>
+      entry && typeof entry.id === "string" && entry.translations &&
+      entry.translations[code] && typeof entry.translations[code].title === "string"
+    );
+    if (!valid) return;
+    window.logEntries = data.entries;
+    renderEntries();
+  } catch {
+    // La versión estática sigue disponible si el servicio no responde.
+  }
+}
+language.onchange = () => {
+  renderLocale(language.value);
+  loadPublicEntries(locale);
+};
 document.querySelector("#close-entry").onclick = () => document.querySelector("#entry-dialog").close();
 renderLocale("es");
+loadPublicEntries(locale);
