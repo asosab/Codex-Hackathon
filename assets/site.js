@@ -43,7 +43,24 @@ function renderEntries() {
     open.setAttribute("aria-label", (strings.read ?? content.es.read) + ": " + copy.title);
     open.onclick = () => {
       const area = document.querySelector("#entry-content");
-      area.replaceChildren(make("div", "N.º " + entry.id, "entry-tag"), make("h2", copy.title), make("p", copy.body));
+      area.replaceChildren(make("div", "N.º " + entry.id, "entry-tag"), make("h2", copy.title));
+      for (const paragraph of (copy.body || "").split("\n\n")) {
+        if (paragraph) area.append(make("p", paragraph));
+      }
+      if (entry.videoUrl) {
+        try {
+          const video = new URL(entry.videoUrl);
+          if (video.protocol === "https:" && ["www.youtube.com", "youtube.com", "youtu.be"].includes(video.hostname)) {
+            const link = make("a", "Ver el video en YouTube ↗");
+            link.href = video.href;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            area.append(link);
+          }
+        } catch {
+          // Una URL inválida no se muestra.
+        }
+      }
       document.querySelector("#entry-dialog").showModal();
     };
     row.append(id, body, open);

@@ -27,6 +27,66 @@ window.siteContent = {
 };
 window.logEntries = [
   {
+    id: "007", date: "2026-12-26", category: "video",
+    videoUrl: "https://youtu.be/6EJrG3R4iSM",
+    translations: {
+      es: {
+        title: "Una carrera de sortija hecha juego",
+        summary: "Un video generado con Codex muestra la idea detrás de nuestra aplicación.",
+        body: "Este es el video que hicimos a los trancazos con Codex para mostrar la idea de la aplicación. El juego consiste en una carrera de caballos en la que hay que ensartar una sortija al final de la calle.\n\nNos inspiramos en las carreras que se hacían hace unos tantos años frente a El Altillo Beni. Queríamos llevar ese recuerdo al juego y este video nos sirvió para mostrar cómo imaginamos la carrera.",
+        category: "Video del juego"
+      }
+    }
+  },
+  {
+    id: "006", date: "2026-12-26", category: "avance",
+    videoUrl: "https://youtube.com/shorts/CDbSGeRJxoo?si=vpCmCBL1pkv5YSR9",
+    translations: {
+      es: {
+        title: "El juego explicado desde el celular",
+        summary: "Con el tiempo encima, grabamos la pantalla del celular para explicar el juego.",
+        body: "Este video es una captura de la pantalla de mi celular. Queríamos explicar el juego y, con el poco tiempo que nos quedaba, fue lo más rápido que pudimos hacer.\n\nEn paralelo estábamos generando un video promocional con Codex. Creo que para cuando termine ya habremos definido quién es quién en el juego y cómo se resuelve todo esto. Por ahora seguimos con la cuenta regresiva.",
+        category: "Avance"
+      }
+    }
+  },
+  {
+    id: "005", date: "2026-12-26", category: "recorrido",
+    videoUrl: "https://www.youtube.com/live/N_C9uebp_ac?si=6F7TWH_fj1JYzAaT",
+    translations: {
+      es: {
+        title: "Un paseo por la hackathon, contra el reloj",
+        summary: "Recorremos los equipos mientras avanza la cuenta regresiva para entregar.",
+        body: "Nos damos una vuelta por los distintos equipos de la hackathon para ver cómo va el trabajo. La cuenta regresiva ya está en marcha y todos tienen poquísimo tiempo para entregar.\n\nEn este video compartimos el recorrido y un vistazo al ambiente de la jornada mientras cada equipo intenta llegar a tiempo.",
+        category: "Recorrido"
+      }
+    }
+  },
+  {
+    id: "004", date: "2026-12-26", category: "idea",
+    videoUrl: "https://www.youtube.com/live/IxV3JzoP1_E?si=RbspFpguY3jq6jNs",
+    translations: {
+      es: {
+        title: "Ya tenemos la idea: vamos por un juego 3D",
+        summary: "Nos presentamos en vivo y contamos qué vamos a construir con Tripo.",
+        body: "¡Ya tenemos la idea! Charly Rodríguez y yo nos presentamos en una nueva transmisión en vivo. Queremos seguir compartiendo el proceso con videos mientras avanzamos.\n\nCharly es ingeniero electrónico y lo encuentran en Instagram como @alvarocharlyrm. Soy Alejandro Sosa, consultor tecnológico y estratega de producto. He trabajado en desarrollo de software y transformación digital, y también soy fundador de Statetty.\n\nVamos a construir un juego en 3D. Para crear los elementos 3D usaremos Tripo. En el video contamos la idea con la que arrancamos.",
+        category: "La idea"
+      }
+    }
+  },
+  {
+    id: "003", date: "2026-12-26", category: "camino",
+    videoUrl: "https://www.youtube.com/live/qf-uBzjeEGo",
+    translations: {
+      es: {
+        title: "Camino a Go Work Santa Cruz",
+        summary: "En el camino, comparto en una transmisión de YouTube cómo uso mis asistentes de IA.",
+        body: "Voy rumbo a Go Work Santa Cruz y aprovecho el camino para conversar en vivo por YouTube sobre algo que uso a menudo: un asistente de IA desde mi propia laptop, con acceso a mis archivos y aplicaciones.\n\nEstos asistentes también pueden ayudar a quienes no se dedican al desarrollo de software. Pienso en organizar la agenda, iniciar una pequeña investigación o preparar y enviar correos por uno. Hay muchas tareas cotidianas en las que pueden echar una mano.\n\nSuelo usar OpenCode por su versatilidad. Hermes me parece ideal para tenerlo en una VPS y poder comunicarme con un asistente que me ayude con distintas tareas, esté donde esté. Y está Devin, al que le tengo un cariño especial. Es con el que he venido desarrollando proyectos últimamente.",
+        category: "En camino"
+      }
+    }
+  },
+  {
     id: "002", date: "2026-12-26", category: "preparacion",
     translations: {
       es: {

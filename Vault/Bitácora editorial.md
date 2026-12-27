@@ -22,3 +22,23 @@ La entrada "Antes de salir" cuenta que ya se está recogiendo la laptop y queda 
 ## 2026-12-26 · Preparación del evento
 
 La entrada 002 cuenta cómo se prepararon la landing, los vaults y las herramientas de trabajo. Se revisó con Humanamente. La publicación menciona Gmail y una VPS de forma general y omite nombres y conexiones de empresas privadas.
+
+## 2026-12-26 · Camino a Go Work
+
+La entrada 003 recoge la conversación en vivo sobre asistentes personales de IA y las preferencias por OpenCode, Hermes y Devin. Se revisó el texto con Humanamente y se añadió un enlace al video de YouTube.
+
+## 2026-12-26 · Ya tenemos la idea
+
+La entrada 004 presenta a Charly Rodríguez y Alejandro Sosa y anuncia el juego 3D con Tripo. Se seleccionaron datos profesionales del perfil curricular para la presentación y se revisó el texto con Humanamente.
+
+## 2026-12-26 · Recorrido por la hackathon
+
+La entrada 005 enlaza el recorrido en vivo por los equipos y recoge la cuenta regresiva para la entrega.
+
+## 2026-12-26 · El juego explicado desde el celular
+
+La entrada 006 enlaza la captura de pantalla del juego y menciona el video promocional en preparación con Codex.
+
+## 2026-12-26 · Una carrera de sortija hecha juego
+
+La entrada 007 enlaza el video generado con Codex y cuenta la inspiración de la carrera frente a El Altillo Beni.
