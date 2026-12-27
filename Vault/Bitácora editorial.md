@@ -66,3 +66,7 @@ La portada incorpora una captura lateral del juego frente a El Altillo Beni y do
 ## 2026-12-27 · Álbum y cronología
 
 La portada prioriza las fotos y la bitácora. El programa previsto queda al final, plegado. Las horas distinguen el inicio de transmisiones, la publicación del video y los nombres de las fotos. Las entradas sin una hora verificable conservan esa indicación.
+
+## 2026-12-27 · Verificación en producción
+
+GitHub Pages completó la versión 47afa70. La prueba tests/landing_smoke.py pasó en la portada y en /es/ con anchos de 1280 y 390 píxeles. Se comprobaron las imágenes, los filtros del álbum, el visor, la bitácora y el programa plegado. Se revisó también la portada publicada en el navegador.
