@@ -74,3 +74,7 @@ GitHub Pages completó la versión 47afa70. La prueba tests/landing_smoke.py pas
 ## 2026-12-27 · Álbum único
 
 El álbum de la landing reúne también las recreaciones y fotografías de referencia del Altillo Beni. La galería se retira de Ring Racer.
+
+## 2026-12-27 · Verificación del álbum único
+
+La landing 7c8b319 publicó las imágenes del Altillo y pasó la prueba de álbum en escritorio y móvil. Ring Racer 6185ee4 retiró la galería, el visor y sus archivos exclusivos. Pages completó ambas versiones. El smoke público de Ring Racer pasó para las páginas, los modelos y la API compartida.
