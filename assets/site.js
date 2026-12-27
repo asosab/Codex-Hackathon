@@ -32,19 +32,30 @@ function renderEntries() {
   const strings = content[locale];
   list.replaceChildren();
   document.querySelector("#count").textContent = window.logEntries.length + " " + (strings.entries ?? content.es.entries);
-  for (const entry of window.logEntries) {
+  const entries = [...window.logEntries].sort((a, b) =>
+    (b.time || "").localeCompare(a.time || "") || b.id.localeCompare(a.id)
+  );
+  for (const entry of entries) {
     const copy = entry.translations[locale] || entry.translations.es;
     if (!copy) continue;
     const row = make("article", null, "log-row");
-    const id = make("span", "N.º " + entry.id, "entry-id");
+    const id = make("div", null, "entry-time");
+    if (entry.time) {
+      const time = make("time", entry.time);
+      time.dateTime = entry.date + "T" + entry.time + ":00-04:00";
+      id.append(time, make("span", entry.timeSource || "Hora"));
+    } else {
+      id.append(make("span", "Sin hora registrada"));
+    }
     const body = make("div");
-    body.append(make("span", [copy.category, entry.date].filter(Boolean).join(" · "), "entry-tag"),
+    body.append(make("span", copy.category, "entry-tag"),
       make("h3", copy.title), make("p", copy.summary));
-    const open = make("button", "↗", "open-entry");
+    const open = make("button", "Leer ↗", "open-entry");
     open.setAttribute("aria-label", (strings.read ?? content.es.read) + ": " + copy.title);
     open.onclick = () => {
       const area = document.querySelector("#entry-content");
-      area.replaceChildren(make("div", "N.º " + entry.id, "entry-tag"), make("h2", copy.title));
+      const stamp = entry.time ? [entry.timeSource, entry.time].filter(Boolean).join(" · ") : "Sin hora registrada";
+      area.replaceChildren(make("div", [copy.category, stamp].filter(Boolean).join(" · "), "entry-tag"), make("h2", copy.title));
       for (const paragraph of (copy.body || "").split("\n\n")) {
         if (paragraph) area.append(make("p", paragraph));
       }
@@ -74,6 +85,59 @@ function renderEntries() {
     list.append(row);
   }
 }
+
+const album = window.photoAlbum || [];
+const photoDialog = document.querySelector("#photo-dialog");
+let activePhotos = album;
+let photoIndex = 0;
+function showPhoto(index) {
+  if (!activePhotos.length) return;
+  photoIndex = (index + activePhotos.length) % activePhotos.length;
+  const photo = activePhotos[photoIndex];
+  const image = document.querySelector("#photo-large");
+  image.src = new URL(photo.file, assetBase).href;
+  image.alt = photo.description;
+  document.querySelector("#photo-title").textContent = photo.title;
+  document.querySelector("#photo-description").textContent =
+    photo.description + (photo.time ? " · Foto " + photo.time : "");
+  document.querySelector("#photo-count").textContent = (photoIndex + 1) + " / " + activePhotos.length;
+}
+function renderAlbum(filter = "todas") {
+  activePhotos = filter === "todas" ? album : album.filter(photo => photo.type === filter);
+  const grid = document.querySelector("#album-grid");
+  grid.replaceChildren();
+  activePhotos.forEach((photo, index) => {
+    const card = make("button", null, "album-card");
+    card.type = "button";
+    const image = make("img");
+    image.src = new URL(photo.file, assetBase).href;
+    image.alt = "";
+    image.loading = "lazy";
+    const caption = make("span", null, "album-card-caption");
+    caption.append(make("span", photo.type === "juego" ? "Juego" : "Evento", "entry-tag"),
+      make("strong", photo.title));
+    if (photo.time) caption.append(make("small", "Foto · " + photo.time));
+    card.append(image, caption);
+    card.onclick = () => { showPhoto(index); photoDialog.showModal(); };
+    grid.append(card);
+  });
+}
+document.querySelectorAll("[data-filter]").forEach(button => {
+  button.onclick = () => {
+    document.querySelectorAll("[data-filter]").forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+    renderAlbum(button.dataset.filter);
+  };
+});
+document.querySelector("#close-photo").onclick = () => photoDialog.close();
+document.querySelector("#prev-photo").onclick = () => showPhoto(photoIndex - 1);
+document.querySelector("#next-photo").onclick = () => showPhoto(photoIndex + 1);
+photoDialog.addEventListener("keydown", event => {
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    showPhoto(photoIndex + (event.key === "ArrowRight" ? 1 : -1));
+  }
+});
+renderAlbum();
 let requestNumber = 0;
 const localEntries = window.logEntries;
 async function loadPublicEntries(code) {

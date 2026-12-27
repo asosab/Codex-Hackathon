@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Primera Codex Community Hackathon en Santa Cruz de la Sierra. Una tarde para crear en duplas con Codex y la API de OpenAI.">
-  <meta name="theme-color" content="#f7f2e8">
+  <meta name="description" content="Fotos, videos y momentos de la Codex Community Hackathon en Santa Cruz de la Sierra.">
+  <meta name="theme-color" content="#f8f3e9">
   <title>Codex Community Hackathon · Santa Cruz</title>
   <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -15,21 +15,20 @@
       <span>Codex <b>Community</b><small>HACKATHON</small></span>
     </a>
     <nav aria-label="Navegación principal">
-      <a href="#mision" data-i18n="mission">El evento</a>
-      <a href="#reto" data-i18n="challenge">El reto</a>
-      <a href="#agenda" data-i18n="agenda">Agenda</a>
+      <a href="#album" data-i18n="album">Álbum</a>
       <a href="#bitacora" data-i18n="log">Bitácora</a>
+      <a href="#evento" data-i18n="mission">El evento</a>
     </nav>
     <label class="language"><span class="sr-only">Idioma</span><select id="language"><option value="es">ES</option></select></label>
   </header>
   <main id="inicio">
     <section class="hero wrap">
       <div class="hero-copy">
-        <div class="kicker"><span class="signal"></span><span data-i18n="eyebrow">SANTA CRUZ DE LA SIERRA · BOLIVIA</span></div>
-        <h1 data-i18n="headline">Cerremos el año construyendo juntos.</h1>
-        <p data-i18n="intro">La primera Codex Community Hackathon reúne a la comunidad para crear en duplas un prototipo navideño con Codex y la API de OpenAI.</p>
+        <div class="kicker"><span class="signal"></span><span data-i18n="eyebrow">SANTA CRUZ DE LA SIERRA · 26 DIC 2026</span></div>
+        <h1 data-i18n="headline">Así se vivió la Codex Community Hackathon</h1>
+        <p data-i18n="intro">Una tarde de juegos, proyectos y demos en GoWork Bolivia. Reviví la jornada a través de las fotos y los videos de los participantes.</p>
         <div class="hero-actions">
-          <a class="cta" href="https://luma.com/wyqx6eui"><span data-i18n="eventLink">Ver evento en Luma</span><span aria-hidden="true">↗</span></a>
+          <a class="cta" href="#album"><span data-i18n="viewAlbum">Ver el álbum</span><span aria-hidden="true">↓</span></a>
           <a class="text-link" href="#bitacora" data-i18n="readLog">Leer la bitácora</a>
         </div>
       </div>
@@ -47,50 +46,56 @@
         </div>
       </div>
     </section>
-    <section id="mision" class="event-section">
+    <section id="album" class="album-section">
       <div class="wrap">
-        <div class="facts">
-          <div><span class="label" data-i18n="when">Cuándo</span><strong data-i18n="date">26 de diciembre de 2026 · 14:00–18:30</strong></div>
-          <div><span class="label" data-i18n="where">Dónde</span><strong>GoWork Bolivia</strong><span data-i18n="city">Santa Cruz de la Sierra, Bolivia</span></div>
-          <div><span class="label" data-i18n="organizer">Organiza</span><strong>Sergio Mauricio Nuñez</strong></div>
-        </div>
-        <div id="reto" class="challenge">
-          <div class="section-index">01 / <span data-i18n="challenge">El reto</span></div>
-          <div>
-            <h2 data-i18n="challengeTitle">Una idea, dos personas, un prototipo.</h2>
-            <p data-i18n="challengeText">Al comenzar la hackathon se revelará un reto navideño. Cada dupla tendrá la tarde para construir una solución funcional con Codex y la API de OpenAI.</p>
-            <h3 data-i18n="audienceTitle">¿Quiénes pueden participar?</h3>
-            <p data-i18n="audienceText">Desarrolladores, estudiantes, diseñadores, emprendedores y cualquier persona interesada en crear con IA.</p>
+        <div class="section-heading">
+          <div><p class="section-index">01 / <span data-i18n="album">Álbum</span></p><h2 data-i18n="albumTitle">Fotos de la jornada</h2></div>
+          <div class="album-filters" role="group" aria-label="Filtrar fotos">
+            <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
+            <button type="button" data-filter="evento" aria-pressed="false">Evento</button>
+            <button type="button" data-filter="juego" aria-pressed="false">Juego</button>
           </div>
         </div>
+        <div id="album-grid" class="album-grid"></div>
       </div>
-    </section>
-    <section id="agenda" class="wrap schedule">
-      <div class="section-index">02 / <span data-i18n="agenda">Agenda</span></div>
-      <h2 data-i18n="scheduleTitle">La tarde, hora por hora</h2>
-      <div class="schedule-list">
-        <div><time>14:00–14:30</time><span data-i18n="slot1">Llegada y formación de duplas</span></div>
-        <div><time>14:30–15:00</time><span data-i18n="slot2">Introducción a Codex y demo en vivo</span></div>
-        <div><time>15:00–16:45</time><span data-i18n="slot3">Trabajo en los prototipos y merienda navideña</span></div>
-        <div><time>16:45–17:00</time><span data-i18n="slot4">Entrega de proyectos</span></div>
-        <div><time>17:00–18:00</time><span data-i18n="slot5">Demos y evaluación del jurado</span></div>
-        <div><time>18:00–18:30</time><span data-i18n="slot6">Premios, foto grupal y cierre</span></div>
-      </div>
-      <div class="practical">
-        <div><h3 data-i18n="bringTitle">Qué traer</h3><p data-i18n="bringText">Traé tu carnet de identidad, laptop y cargador. Dejá ChatGPT y Codex listos para usar y, si podés, llevá datos móviles de respaldo.</p></div>
-        <div><h3 data-i18n="entryTitle">Inscripción</h3><p data-i18n="entryText">La entrada es gratuita. Hay 30 cupos y la inscripción requiere aprobación en Luma. Podés llegar sin dupla.</p></div>
-        <div><h3 data-i18n="supportTitle">Apoyo y premios</h3><p data-i18n="supportText">Tripo AI ofrece 3.000 créditos por participante para crear en 3D. El jurado reconocerá a las dos mejores duplas.</p></div>
-      </div>
-      <p class="community-link"><a class="text-link" href="https://linktr.ee/codexbolivia" data-i18n="communityLink">Redes de Codex Community Bolivia ↗</a></p>
     </section>
     <section id="bitacora" class="wrap log">
-      <div class="section-index">03 / <span data-i18n="log">Bitácora</span></div>
-      <div class="log-heading"><h2 data-i18n="logTitle">Lo que construimos</h2><span id="count"></span></div>
+      <div class="section-heading">
+        <div><p class="section-index">02 / <span data-i18n="log">Bitácora</span></p><h2 data-i18n="logTitle">Lo que pasó</h2></div>
+        <span id="count"></span>
+      </div>
+      <p class="section-note">Horas de Santa Cruz de la Sierra. En vivo indica el inicio de la transmisión, Foto indica la hora del nombre de la imagen y Publicado indica la hora de publicación del video.</p>
       <div id="entries"></div>
+    </section>
+    <section id="evento" class="event-section">
+      <div class="wrap event-info">
+        <p class="section-index">03 / <span data-i18n="mission">El evento</span></p>
+        <h2>Sobre la hackathon</h2>
+        <p>La primera Codex Community Hackathon de Santa Cruz de la Sierra se realizó el 26 de diciembre de 2026 en GoWork Bolivia. Los equipos crearon prototipos con Codex y la API de OpenAI.</p>
+        <details id="agenda">
+          <summary>Consultar el programa previsto</summary>
+          <div class="schedule-list">
+            <div><time>14:00–14:30</time><span>Llegada y formación de duplas</span></div>
+            <div><time>14:30–15:00</time><span>Introducción a Codex y demo en vivo</span></div>
+            <div><time>15:00–16:45</time><span>Trabajo en los prototipos y merienda navideña</span></div>
+            <div><time>16:45–17:00</time><span>Entrega de proyectos</span></div>
+            <div><time>17:00–18:00</time><span>Demos y evaluación del jurado</span></div>
+            <div><time>18:00–18:30</time><span>Premios, foto grupal y cierre</span></div>
+          </div>
+        </details>
+        <p><a class="text-link" href="https://luma.com/wyqx6eui">Ficha del evento en Luma ↗</a></p>
+      </div>
     </section>
   </main>
   <footer class="wrap footer"><span>CODEX COMMUNITY HACKATHON</span><a href="#inicio" data-i18n="top">Volver arriba ↑</a></footer>
   <dialog id="entry-dialog"><div id="entry-content"></div><button id="close-entry" data-i18n="close">Cerrar</button></dialog>
+  <dialog id="photo-dialog" aria-label="Visor de fotos">
+    <div class="photo-toolbar"><span id="photo-count" aria-live="polite"></span><button id="close-photo" type="button">Cerrar</button></div>
+    <img id="photo-large" alt="">
+    <div class="photo-caption"><div><h2 id="photo-title"></h2><p id="photo-description"></p></div>
+      <div class="photo-controls"><button id="prev-photo" type="button" aria-label="Foto anterior">←</button><button id="next-photo" type="button" aria-label="Foto siguiente">→</button></div>
+    </div>
+  </dialog>
   <script src="assets/content.js"></script>
   <script src="assets/site-config.js"></script>
   <script src="assets/site.js"></script>

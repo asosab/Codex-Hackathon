@@ -56,3 +56,7 @@ Se sustituyeron la ilustración orbital y la paleta oscura por una identidad de 
 ## 2026-12-26 · Vista previa de portada
 
 La primera captura de prueba falló porque el script temporal no incluía la función de captura. Se sustituyó la llamada por la captura directa y se comprobó visualmente la portada.
+
+## 2026-12-27 · Prueba local y hora de video
+
+El comando de servidor temporal con Start-Process y Stop-Process fue rechazado por la política de ejecución. La prueba pasó usando un servidor HTTP en el mismo proceso de Python. La consulta de metadatos de un video de YouTube pidió iniciar sesión, por lo que su hora quedó sin registrar.

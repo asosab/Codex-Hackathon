@@ -62,3 +62,7 @@ La entrada 011 reúne la foto del equipo. Se tomó la presentación previa como 
 ## 2026-12-26 · Portada de Ring Racer
 
 La portada incorpora una captura lateral del juego frente a El Altillo Beni y dos recortes de la foto del equipo. Se revisaron las versiones de la raíz y de /es/.
+
+## 2026-12-27 · Álbum y cronología
+
+La portada prioriza las fotos y la bitácora. El programa previsto queda al final, plegado. Las horas distinguen el inicio de transmisiones, la publicación del video y los nombres de las fotos. Las entradas sin una hora verificable conservan esa indicación.

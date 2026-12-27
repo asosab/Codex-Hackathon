@@ -2,9 +2,10 @@
 window.siteContent = {
   es: {
     mission: "El evento", challenge: "El reto", log: "Bitácora",
-    eyebrow: "SANTA CRUZ DE LA SIERRA · BOLIVIA",
-    headline: "Cerremos el año construyendo juntos.",
-    intro: "La primera Codex Community Hackathon reúne a la comunidad para crear en duplas un prototipo navideño con Codex y la API de OpenAI.",
+    eyebrow: "SANTA CRUZ DE LA SIERRA · 26 DIC 2026",
+    headline: "Así se vivió la Codex Community Hackathon",
+    intro: "Una tarde de juegos, proyectos y demos en GoWork Bolivia. Reviví la jornada a través de las fotos y los videos de los participantes.",
+    album: "Álbum", albumTitle: "Fotos de la jornada", viewAlbum: "Ver el álbum",
     eventLink: "Ver evento en Luma", readLog: "Leer la bitácora",
     figure: "TALLER DE FIN DE AÑO", coverTeam: "Equipo Ring Racer",
     when: "Cuándo", date: "26 de diciembre de 2026 · 14:00–18:30",
@@ -21,13 +22,13 @@ window.siteContent = {
     entryTitle: "Inscripción", entryText: "La entrada es gratuita. Hay 30 cupos y la inscripción requiere aprobación en Luma. Podés llegar sin dupla.",
     supportTitle: "Apoyo y premios", supportText: "Tripo AI ofrece 3.000 créditos por participante para crear en 3D. El jurado reconocerá a las dos mejores duplas.",
     communityLink: "Redes de Codex Community Bolivia ↗",
-    logTitle: "Lo que construimos", top: "Volver arriba ↑", close: "Cerrar",
+    logTitle: "Lo que pasó", top: "Volver arriba ↑", close: "Cerrar",
     read: "Abrir entrada", entries: "entradas"
   }
 };
 window.logEntries = [
   {
-    id: "011", date: "2026-12-26", category: "equipo",
+    id: "011", date: "2026-12-26", time: "20:26", timeSource: "Foto", category: "equipo",
     imageFile: "equipo-alejandro-charly.jpg",
     translations: {
       es: {
@@ -40,7 +41,7 @@ window.logEntries = [
     }
   },
   {
-    id: "010", date: "2026-12-26", category: "sorteo",
+    id: "010", date: "2026-12-26", time: "18:46", timeSource: "Foto", category: "sorteo",
     imageFile: "arianne-somoza-sorteo.jpg",
     translations: {
       es: {
@@ -53,7 +54,7 @@ window.logEntries = [
     }
   },
   {
-    id: "009", date: "2026-12-26", category: "premios",
+    id: "009", date: "2026-12-26", time: "18:43", timeSource: "Foto", category: "premios",
     imageFile: "midnight-coders-primer-lugar.jpg",
     translations: {
       es: {
@@ -66,7 +67,7 @@ window.logEntries = [
     }
   },
   {
-    id: "008", date: "2026-12-26", category: "premios",
+    id: "008", date: "2026-12-26", time: "18:42", timeSource: "Foto", category: "premios",
     imageFile: "panda-claus-segundo-lugar.jpg",
     translations: {
       es: {
@@ -91,7 +92,7 @@ window.logEntries = [
     }
   },
   {
-    id: "006", date: "2026-12-26", category: "avance",
+    id: "006", date: "2026-12-26", time: "17:10", timeSource: "Publicado", category: "avance",
     videoUrl: "https://youtube.com/shorts/CDbSGeRJxoo?si=vpCmCBL1pkv5YSR9",
     translations: {
       es: {
@@ -103,7 +104,7 @@ window.logEntries = [
     }
   },
   {
-    id: "005", date: "2026-12-26", category: "recorrido",
+    id: "005", date: "2026-12-26", time: "16:30", timeSource: "En vivo", category: "recorrido",
     videoUrl: "https://www.youtube.com/live/N_C9uebp_ac?si=6F7TWH_fj1JYzAaT",
     translations: {
       es: {
@@ -115,7 +116,7 @@ window.logEntries = [
     }
   },
   {
-    id: "004", date: "2026-12-26", category: "idea",
+    id: "004", date: "2026-12-26", time: "15:28", timeSource: "En vivo", category: "idea",
     videoUrl: "https://www.youtube.com/live/IxV3JzoP1_E?si=RbspFpguY3jq6jNs",
     translations: {
       es: {
@@ -127,7 +128,7 @@ window.logEntries = [
     }
   },
   {
-    id: "003", date: "2026-12-26", category: "camino",
+    id: "003", date: "2026-12-26", time: "13:52", timeSource: "En vivo", category: "camino",
     videoUrl: "https://www.youtube.com/live/qf-uBzjeEGo",
     translations: {
       es: {
@@ -160,4 +161,12 @@ window.logEntries = [
       }
     }
   }
+];
+
+window.photoAlbum = [
+  {file: "ring-racer-escena.webp", type: "juego", title: "La sortija del Altillo", description: "Vista lateral de Ring Racer frente a El Altillo Beni."},
+  {file: "equipo-alejandro-charly.jpg", type: "evento", title: "Equipo Ring Racer", description: "Alejandro Sosa y Charly Rodríguez.", time: "20:26"},
+  {file: "arianne-somoza-sorteo.jpg", type: "evento", title: "Ganadora del sorteo", description: "Arianne Somoza.", time: "18:46"},
+  {file: "midnight-coders-primer-lugar.jpg", type: "evento", title: "Primer lugar · Midnight Coders", description: "El equipo ganador de la hackathon.", time: "18:43"},
+  {file: "panda-claus-segundo-lugar.jpg", type: "evento", title: "Segundo lugar · Panda Claus", description: "El equipo que obtuvo el segundo lugar.", time: "18:42"}
 ];
