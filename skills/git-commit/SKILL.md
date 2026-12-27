@@ -14,3 +14,5 @@ description: Gestiona commits y subidas de Codex-Hackathon por terminal. Úsala 
 ## Mejoras del proceso
 
 Ante cada fallo, registra el problema y su estado en `Vault/Dificultades.md`. Corrige esta habilidad con el diagnóstico o la solución comprobada. Si sigue abierto, documenta el próximo paso y evita presentar hipótesis como hechos.
+
+Si la copia local del juego está atrasada y la descarga por Git queda esperando, consulta la versión remota antes de preparar una actualización. Conserva los cambios locales pendientes y actualiza la rama sin forzarla.

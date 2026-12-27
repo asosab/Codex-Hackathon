@@ -165,6 +165,11 @@ window.logEntries = [
 
 window.photoAlbum = [
   {file: "ring-racer-escena.webp", type: "juego", title: "La sortija del Altillo", description: "Vista lateral de Ring Racer frente a El Altillo Beni."},
+  {file: "altillo-balcon-frente.webp", type: "juego", title: "Balcón frontal del Altillo", description: "Recreación 3D del balcón y sus barandas."},
+  {file: "altillo-balcon-lateral.webp", type: "juego", title: "Vista lateral del Altillo", description: "Recreación 3D del corredor y la escalera."},
+  {file: "altillo-balcon-acceso.webp", type: "juego", title: "Acceso al balcón", description: "Detalle de la escalera de la recreación 3D."},
+  {file: "altillo-referencia-1.webp", type: "juego", title: "Fachada de referencia", description: "Fotografía del corredor y el techo de tejas del Altillo Beni."},
+  {file: "altillo-referencia-2.webp", type: "juego", title: "Corredor de referencia", description: "Fotografía de los horcones y la baranda del Altillo Beni."},
   {file: "equipo-alejandro-charly.jpg", type: "evento", title: "Equipo Ring Racer", description: "Alejandro Sosa y Charly Rodríguez.", time: "20:26"},
   {file: "arianne-somoza-sorteo.jpg", type: "evento", title: "Ganadora del sorteo", description: "Arianne Somoza.", time: "18:46"},
   {file: "midnight-coders-primer-lugar.jpg", type: "evento", title: "Primer lugar · Midnight Coders", description: "El equipo ganador de la hackathon.", time: "18:43"},

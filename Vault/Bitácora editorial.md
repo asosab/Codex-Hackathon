@@ -70,3 +70,7 @@ La portada prioriza las fotos y la bitácora. El programa previsto queda al fina
 ## 2026-12-27 · Verificación en producción
 
 GitHub Pages completó la versión 47afa70. La prueba tests/landing_smoke.py pasó en la portada y en /es/ con anchos de 1280 y 390 píxeles. Se comprobaron las imágenes, los filtros del álbum, el visor, la bitácora y el programa plegado. Se revisó también la portada publicada en el navegador.
+
+## 2026-12-27 · Álbum único
+
+El álbum de la landing reúne también las recreaciones y fotografías de referencia del Altillo Beni. La galería se retira de Ring Racer.

@@ -60,3 +60,7 @@ La primera captura de prueba falló porque el script temporal no incluía la fun
 ## 2026-12-27 · Prueba local y hora de video
 
 El comando de servidor temporal con Start-Process y Stop-Process fue rechazado por la política de ejecución. La prueba pasó usando un servidor HTTP en el mismo proceso de Python. La consulta de metadatos de un video de YouTube pidió iniciar sesión, por lo que su hora quedó sin registrar.
+
+## 2026-12-27 · Actualización del repositorio del juego
+
+La descarga por Git quedó esperando y se interrumpió. La consulta de GitHub confirmó que la copia local estaba atrasada. Se usó la versión remota como base para conservar los cambios pendientes de la copia local.
