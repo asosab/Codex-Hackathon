@@ -52,3 +52,7 @@ Se sustituyeron la ilustración orbital y la paleta oscura por una identidad de 
 - Estado
 
 [[Inicio]]
+
+## 2026-12-26 · Vista previa de portada
+
+La primera captura de prueba falló porque el script temporal no incluía la función de captura. Se sustituyó la llamada por la captura directa y se comprobó visualmente la portada.

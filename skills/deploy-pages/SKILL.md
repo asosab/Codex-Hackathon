@@ -13,3 +13,5 @@ description: Publica y verifica la landing de Codex-Hackathon en GitHub Pages. �
 ## Mejoras del proceso
 
 Registra cada fallo en `Vault/Dificultades.md` y actualiza esta habilidad con el paso que evitó o resolvió el error. Conserva los pendientes cuando no puedas verificar la solución.
+
+Para revisar una captura local con un script temporal, comprueba que la función de captura esté definida y verifica que se haya creado la imagen antes de revisarla.

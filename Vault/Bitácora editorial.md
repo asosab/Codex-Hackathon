@@ -42,3 +42,23 @@ La entrada 006 enlaza la captura de pantalla del juego y menciona el video promo
 ## 2026-12-26 · Una carrera de sortija hecha juego
 
 La entrada 007 enlaza el video generado con Codex y cuenta la inspiración de la carrera frente a El Altillo Beni.
+
+## 2026-12-26 · Segundo lugar para Panda Claus
+
+La entrada 008 registra el segundo lugar de Panda Claus e incluye la foto compartida del momento.
+
+## 2026-12-26 · Primer lugar para Midnight Coders
+
+La entrada 009 anuncia el primer lugar de Midnight Coders e incluye la foto compartida.
+
+## 2026-12-26 · Sorteo
+
+La entrada 010 anuncia a Arianne Somoza como ganadora del sorteo e incluye la foto compartida.
+
+## 2026-12-26 · Foto del equipo
+
+La entrada 011 reúne la foto del equipo. Se tomó la presentación previa como referencia para los nombres de Alejandro y Charly.
+
+## 2026-12-26 · Portada de Ring Racer
+
+La portada incorpora una captura lateral del juego frente a El Altillo Beni y dos recortes de la foto del equipo. Se revisaron las versiones de la raíz y de /es/.

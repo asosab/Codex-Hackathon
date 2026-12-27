@@ -1,4 +1,5 @@
 const content = window.siteContent;
+const assetBase = new URL(".", document.currentScript.src);
 const language = document.querySelector("#language");
 let locale = "es";
 for (const code of Object.keys(content)) {
@@ -46,6 +47,12 @@ function renderEntries() {
       area.replaceChildren(make("div", "N.º " + entry.id, "entry-tag"), make("h2", copy.title));
       for (const paragraph of (copy.body || "").split("\n\n")) {
         if (paragraph) area.append(make("p", paragraph));
+      }
+      if (entry.imageFile && /^[a-zA-Z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(entry.imageFile)) {
+        const photo = make("img", null, "entry-photo");
+        photo.src = new URL(entry.imageFile, assetBase).href;
+        photo.alt = copy.imageAlt || copy.title;
+        area.append(photo);
       }
       if (entry.videoUrl) {
         try {

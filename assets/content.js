@@ -6,7 +6,7 @@ window.siteContent = {
     headline: "Cerremos el año construyendo juntos.",
     intro: "La primera Codex Community Hackathon reúne a la comunidad para crear en duplas un prototipo navideño con Codex y la API de OpenAI.",
     eventLink: "Ver evento en Luma", readLog: "Leer la bitácora",
-    figure: "TALLER DE FIN DE AÑO",
+    figure: "TALLER DE FIN DE AÑO", coverTeam: "Equipo Ring Racer",
     when: "Cuándo", date: "26 de diciembre de 2026 · 14:00–18:30",
     where: "Dónde", city: "Santa Cruz de la Sierra, Bolivia", organizer: "Organiza",
     challengeTitle: "Una idea, dos personas, un prototipo.",
@@ -26,6 +26,58 @@ window.siteContent = {
   }
 };
 window.logEntries = [
+  {
+    id: "011", date: "2026-12-26", category: "equipo",
+    imageFile: "equipo-alejandro-charly.jpg",
+    translations: {
+      es: {
+        title: "Una foto del equipo",
+        summary: "Alejandro y Charly, compañeros en el juego de la carrera de sortija.",
+        body: "Aquí estamos Charly Rodríguez y yo, Alejandro Sosa, los dos participantes del equipo. Durante la hackathon trabajamos juntos en el juego de la carrera de sortija. Esta foto queda como recuerdo de la jornada.",
+        imageAlt: "Foto del equipo de Alejandro y Charly en la hackathon",
+        category: "Equipo"
+      }
+    }
+  },
+  {
+    id: "010", date: "2026-12-26", category: "sorteo",
+    imageFile: "arianne-somoza-sorteo.jpg",
+    translations: {
+      es: {
+        title: "¡Arianne Somoza ganó el sorteo!",
+        summary: "Ya tenemos ganadora del sorteo de la hackathon.",
+        body: "Y el premio del sorteo es para… ¡Arianne Somoza!\n\nCompartimos la foto del momento. ¡Muchas felicidades, Arianne!",
+        imageAlt: "Foto de la ganadora del sorteo, Arianne Somoza",
+        category: "Sorteo"
+      }
+    }
+  },
+  {
+    id: "009", date: "2026-12-26", category: "premios",
+    imageFile: "midnight-coders-primer-lugar.jpg",
+    translations: {
+      es: {
+        title: "Primer lugar para Midnight Coders. ¡Me derrito!",
+        summary: "Midnight Coders ganó el primer lugar de la hackathon.",
+        body: "Llegó el momento de anunciar el primer lugar y fue para Midnight Coders. ¡Me derrito!\n\nAquí queda la foto del momento. Felicidades al equipo por su proyecto y por llegar a la entrega.",
+        imageAlt: "Foto del primer lugar de Midnight Coders en la hackathon de Santa Cruz",
+        category: "Premios"
+      }
+    }
+  },
+  {
+    id: "008", date: "2026-12-26", category: "premios",
+    imageFile: "panda-claus-segundo-lugar.jpg",
+    translations: {
+      es: {
+        title: "Segundo lugar para Panda Claus",
+        summary: "Después de presentar los proyectos, Panda Claus se llevó el segundo lugar.",
+        body: "Terminadas las presentaciones de los proyectos, llegó el momento de conocer a los ganadores. ¡Segundo lugar para Panda Claus!\n\nCompartimos una foto del momento en la hackathon de Santa Cruz. Felicidades al equipo por su trabajo.",
+        imageAlt: "Foto del segundo lugar de Panda Claus en la Codex Community Hackathon de Santa Cruz",
+        category: "Premios"
+      }
+    }
+  },
   {
     id: "007", date: "2026-12-26", category: "video",
     videoUrl: "https://youtu.be/6EJrG3R4iSM",

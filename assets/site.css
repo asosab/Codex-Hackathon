@@ -12,3 +12,16 @@ h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(48px,6.4vw,96px);font-weight:760;l
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .schedule{padding-top:45px}.schedule h2{font-size:clamp(32px,4vw,56px);letter-spacing:-.06em;line-height:1.1;margin:10px 0 22px}.schedule-list{border-top:1px solid var(--line)}.schedule-list>div{display:grid;grid-template-columns:145px 1fr;gap:15px;padding:12px 0;border-bottom:1px solid var(--line)}.schedule-list time{font:14px ui-monospace,Consolas,monospace;color:var(--red)}.practical{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding-top:25px}.practical h3{font-size:21px;letter-spacing:-.035em}.practical p{color:var(--muted);line-height:1.55;margin-top:6px}@media(max-width:760px){.practical{grid-template-columns:1fr;gap:18px}.schedule-list>div{grid-template-columns:105px 1fr}.schedule-list time{font-size:12px}.header nav{gap:14px}}
 .community-link{margin-top:24px;font-size:14px}
+.entry-photo{display:block;width:100%;height:auto;border-radius:8px;margin:16px 0}
+.ring-cover{display:grid;gap:12px}
+.cover-scene{position:relative;overflow:hidden;border-radius:20px;background:#273b31;box-shadow:0 10px 24px #243b3024}
+.cover-scene img{width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:0}
+.art .cover-scene figcaption{position:absolute;bottom:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0;color:#fffaf1;font-size:11px}
+.art .cover-scene figcaption span{background:#17251fe8;border:1px solid #fffaf13b;border-radius:20px;padding:6px 10px;line-height:1.2}
+.art .cover-scene figcaption span:last-child{color:#fffaf1;font-size:11px}
+.cover-team{display:flex;align-items:center;gap:14px;padding:10px 14px;border:1px solid var(--line);border-radius:16px;background:var(--cream)}
+.team-portraits{display:flex;flex-shrink:0;padding-right:2px}
+.art .team-portraits img{width:52px;height:52px;object-fit:cover;border-radius:50%;border:2px solid var(--cream)}
+.team-portraits img+img{margin-left:-10px}
+.team-label{display:block;color:var(--red);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.cover-team strong{display:block;font-size:clamp(14px,1.3vw,18px);letter-spacing:-.025em}
