@@ -86,3 +86,7 @@ La portada enlaza el juego publicado desde la acción principal del encabezado. 
 ## 2026-12-29 · Nuevas capturas de Ring Racer
 
 El álbum incorpora seis capturas del juego: la carrera frente al Altillo, los jinetes en la calle Beni, la estatua de la plaza 24 de Septiembre y la Catedral de San Lorenzo por dentro y por fuera. Los títulos y las descripciones se revisaron con Humanamente.
+
+## 2026-12-29 · Referencias del Altillo fuera del álbum
+
+Las dos fotografías de referencia de la fachada y el corredor del Altillo Beni se retiraron del álbum. Las recreaciones 3D permanecen junto a las demás capturas del juego.
