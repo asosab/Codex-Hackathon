@@ -90,3 +90,7 @@ El álbum incorpora seis capturas del juego: la carrera frente al Altillo, los j
 ## 2026-12-29 · Referencias del Altillo fuera del álbum
 
 Las dos fotografías de referencia de la fachada y el corredor del Altillo Beni se retiraron del álbum. Las recreaciones 3D permanecen junto a las demás capturas del juego.
+
+## 2026-12-29 · Crédito de Tripo AI
+
+El álbum indica que todas las imágenes del juego se crearon con Tripo AI y enlaza su sitio oficial, tripo3d.ai. El crédito se aplica a las imágenes del juego, no a las fotografías del evento.

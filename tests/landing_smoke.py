@@ -45,6 +45,10 @@ def check_site(base):
                 game_link = page.locator('a[href="https://asosab.github.io/Ring-Racer/"]')
                 assert game_link.count() == 1
                 assert game_link.inner_text().strip().startswith("Jugar Ring Racer")
+                tripo_link = page.locator('a[href="https://www.tripo3d.ai/"]')
+                assert tripo_link.count() == 1
+                assert tripo_link.inner_text().strip().startswith("tripo3d.ai")
+                assert "Todas las imágenes del juego" in tripo_link.locator("xpath=..").inner_text()
                 assert page.locator(".album-card").count() >= 14
                 for image in page.locator(".album-card img").all():
                     image.scroll_into_view_if_needed()
