@@ -5,7 +5,7 @@ window.siteContent = {
     eyebrow: "SANTA CRUZ DE LA SIERRA · 26 DIC 2026",
     headline: "Así se vivió la Codex Community Hackathon",
     intro: "Una tarde de juegos, proyectos y demos en GoWork Bolivia. Reviví la jornada a través de las fotos y los videos de los participantes.",
-    album: "Álbum", albumTitle: "Fotos de la jornada", viewAlbum: "Ver el álbum",
+    album: "Álbum", albumTitle: "Fotos de la jornada", playGame: "Jugar Ring Racer", viewAlbum: "Ver el álbum",
     eventLink: "Ver evento en Luma", readLog: "Leer la bitácora",
     figure: "TALLER DE FIN DE AÑO", coverTeam: "Equipo Ring Racer",
     when: "Cuándo", date: "26 de diciembre de 2026 · 14:00–18:30",

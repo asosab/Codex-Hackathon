@@ -64,3 +64,7 @@ El comando de servidor temporal con Start-Process y Stop-Process fue rechazado p
 ## 2026-12-27 · Actualización del repositorio del juego
 
 La descarga por Git quedó esperando y se interrumpió. La consulta de GitHub confirmó que la copia local estaba atrasada. Se usó la versión remota como base para conservar los cambios pendientes de la copia local.
+
+## 2026-12-29 · Servidor local aislado de Playwright
+
+El smoke no pudo acceder al servidor HTTP iniciado en otra sesión de terminal y devolvió `ERR_CONNECTION_TIMED_OUT`. Se incorporó la opción `--local` a `tests/landing_smoke.py`; esta opción levanta el servidor dentro del mismo proceso de la prueba y lo cierra al terminar.

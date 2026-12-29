@@ -1,14 +1,36 @@
 """Prueba de lectura del sitio publicado. No escribe datos."""
 import os
 import sys
+from contextlib import contextmanager
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Thread
 
 from playwright.sync_api import sync_playwright
 
 
-def main():
-    base = (sys.argv[1] if len(sys.argv) > 1 else
-            "https://asosab.github.io/Codex-Hackathon/").rstrip("/") + "/"
+class QuietHandler(SimpleHTTPRequestHandler):
+    def log_message(self, format, *args):
+        pass
+
+
+@contextmanager
+def local_site():
+    root = Path(__file__).resolve().parents[1]
+    handler = partial(QuietHandler, directory=root)
+    server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    thread = Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    try:
+        yield f"http://127.0.0.1:{server.server_port}/"
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join()
+
+
+def check_site(base):
     chrome = Path("C:/Program Files/Google/Chrome/Application/chrome.exe")
     executable = os.environ.get("CHROME_PATH") or (str(chrome) if chrome.exists() else None)
     with sync_playwright() as playwright:
@@ -20,6 +42,9 @@ def main():
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 response = page.goto(base + path, wait_until="networkidle")
                 assert response and response.ok, f"Página no disponible: {path}"
+                game_link = page.locator('a[href="https://asosab.github.io/Ring-Racer/"]')
+                assert game_link.count() == 1
+                assert game_link.inner_text().strip().startswith("Jugar Ring Racer")
                 assert page.locator(".album-card").count() >= 10
                 for image in page.locator(".album-card img").all():
                     image.scroll_into_view_if_needed()
@@ -52,6 +77,15 @@ def main():
                 page.close()
         finally:
             browser.close()
+
+
+def main():
+    target = sys.argv[1] if len(sys.argv) > 1 else "https://asosab.github.io/Codex-Hackathon/"
+    if target == "--local":
+        with local_site() as base:
+            check_site(base)
+    else:
+        check_site(target.rstrip("/") + "/")
 
 
 if __name__ == "__main__":

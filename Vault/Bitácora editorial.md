@@ -78,3 +78,7 @@ El álbum de la landing reúne también las recreaciones y fotografías de refer
 ## 2026-12-27 · Verificación del álbum único
 
 La landing 7c8b319 publicó las imágenes del Altillo y pasó la prueba de álbum en escritorio y móvil. Ring Racer 6185ee4 retiró la galería, el visor y sus archivos exclusivos. Pages completó ambas versiones. El smoke público de Ring Racer pasó para las páginas, los modelos y la API compartida.
+
+## 2026-12-29 · Enlace a Ring Racer
+
+La portada enlaza el juego publicado desde la acción principal del encabezado. El texto "Jugar Ring Racer" se revisó con Humanamente y se incorporó en la raíz y en /es/.
