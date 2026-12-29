@@ -4,7 +4,7 @@ window.siteContent = {
     mission: "El evento", challenge: "El reto", log: "Bitácora",
     eyebrow: "SANTA CRUZ DE LA SIERRA · 26 DIC 2026",
     headline: "Así se vivió la Codex Community Hackathon",
-    intro: "Una tarde de juegos, proyectos y demos en GoWork Bolivia. Reviví la jornada a través de las fotos y los videos de los participantes.",
+    intro: "Una tarde de juegos, proyectos y demos en GoWork Bolivia. Nuestro proyecto fue Ring Racer, un juego navideño en 3D. Todas las imágenes 3D de los juegos del evento se crearon con Tripo AI, que donó créditos para la hackathon.",
     album: "Álbum", albumTitle: "Fotos de la jornada", playGame: "Jugar Ring Racer", viewAlbum: "Ver el álbum",
     eventLink: "Ver evento en Luma", readLog: "Leer la bitácora",
     figure: "TALLER DE FIN DE AÑO", coverTeam: "Equipo Ring Racer",
@@ -20,7 +20,7 @@ window.siteContent = {
     slot5: "Demos y evaluación del jurado", slot6: "Premios, foto grupal y cierre",
     bringTitle: "Qué traer", bringText: "Traé tu carnet de identidad, laptop y cargador. Dejá ChatGPT y Codex listos para usar y, si podés, llevá datos móviles de respaldo.",
     entryTitle: "Inscripción", entryText: "La entrada es gratuita. Hay 30 cupos y la inscripción requiere aprobación en Luma. Podés llegar sin dupla.",
-    supportTitle: "Apoyo y premios", supportText: "Tripo AI ofrece 3.000 créditos por participante para crear en 3D. El jurado reconocerá a las dos mejores duplas.",
+    supportTitle: "Apoyo y premios", supportText: "Tripo AI donó 3.000 créditos por participante para crear en 3D. El jurado reconocerá a las dos mejores duplas.",
     communityLink: "Redes de Codex Community Bolivia ↗",
     logTitle: "Lo que pasó", top: "Volver arriba ↑", close: "Cerrar",
     read: "Abrir entrada", entries: "entradas"
@@ -122,7 +122,7 @@ window.logEntries = [
       es: {
         title: "Ya tenemos la idea: vamos por un juego 3D",
         summary: "Nos presentamos en vivo y contamos qué vamos a construir con Tripo.",
-        body: "¡Ya tenemos la idea! Charly Rodríguez y yo nos presentamos en una nueva transmisión en vivo. Queremos seguir compartiendo el proceso con videos mientras avanzamos.\n\nCharly es ingeniero electrónico y lo encuentran en Instagram como @alvarocharlyrm. Soy Alejandro Sosa, consultor tecnológico y estratega de producto. He trabajado en desarrollo de software y transformación digital, y también soy fundador de Statetty.\n\nVamos a construir un juego en 3D. Para crear los elementos 3D usaremos Tripo. En el video contamos la idea con la que arrancamos.",
+        body: "¡Ya tenemos la idea! Charly Rodríguez y yo nos presentamos en una nueva transmisión en vivo. Queremos seguir compartiendo el proceso con videos mientras avanzamos.\n\nCharly es ingeniero electrónico y lo encuentran en Instagram como @alvarocharlyrm. Soy Alejandro Sosa, consultor tecnológico y estratega de producto. He trabajado en desarrollo de software y transformación digital, y también soy fundador de Statetty.\n\nVamos a construir un juego navideño en 3D. Para crear los elementos 3D usaremos Tripo AI, que donó créditos a los participantes. En el video contamos la idea con la que arrancamos.",
         category: "La idea"
       }
     }

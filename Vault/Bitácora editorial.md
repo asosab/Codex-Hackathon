@@ -93,4 +93,8 @@ Las dos fotografías de referencia de la fachada y el corredor del Altillo Beni 
 
 ## 2026-12-29 · Crédito de Tripo AI
 
-El álbum indica que todas las imágenes del juego se crearon con Tripo AI y enlaza su sitio oficial, tripo3d.ai. El crédito se aplica a las imágenes del juego, no a las fotografías del evento.
+La landing indica que todas las imágenes 3D de los juegos del evento se crearon con Tripo AI y enlaza su sitio oficial, tripo3d.ai. También registra la donación de 3.000 créditos por participante para la hackathon.
+
+## 2026-12-29 · Juego navideño en 3D
+
+La introducción y la sección sobre la hackathon presentan Ring Racer como un juego navideño en 3D. El texto se revisó con Humanamente y conserva los datos del reto.

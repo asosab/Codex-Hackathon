@@ -48,7 +48,9 @@ def check_site(base):
                 tripo_link = page.locator('a[href="https://www.tripo3d.ai/"]')
                 assert tripo_link.count() == 1
                 assert tripo_link.inner_text().strip().startswith("tripo3d.ai")
-                assert "Todas las imágenes del juego" in tripo_link.locator("xpath=..").inner_text()
+                assert "Todas las imágenes 3D de los juegos del evento" in tripo_link.locator("xpath=..").inner_text()
+                assert page.get_by_text("juego navideño en 3D", exact=False).count() >= 2
+                assert page.get_by_text("3.000 créditos por participante", exact=False).count() >= 2
                 assert page.locator(".album-card").count() >= 14
                 for image in page.locator(".album-card img").all():
                     image.scroll_into_view_if_needed()
