@@ -45,13 +45,13 @@ def check_site(base):
                 game_link = page.locator('a[href="https://asosab.github.io/Ring-Racer/"]')
                 assert game_link.count() == 1
                 assert game_link.inner_text().strip().startswith("Jugar Ring Racer")
-                assert page.locator(".album-card").count() >= 10
+                assert page.locator(".album-card").count() >= 16
                 for image in page.locator(".album-card img").all():
                     image.scroll_into_view_if_needed()
                     image.evaluate("(img) => img.decode()")
                     assert image.evaluate("(img) => img.naturalWidth > 0")
                 page.locator('[data-filter="juego"]').click()
-                assert page.locator(".album-card").count() >= 6
+                assert page.locator(".album-card").count() >= 12
                 page.locator(".album-card").first.click()
                 assert page.locator("#photo-dialog").is_visible()
                 page.locator("#close-photo").click()

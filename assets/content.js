@@ -165,6 +165,12 @@ window.logEntries = [
 
 window.photoAlbum = [
   {file: "ring-racer-escena.webp", type: "juego", title: "La sortija del Altillo", description: "Vista lateral de Ring Racer frente a El Altillo Beni."},
+  {file: "ring-racer-carrera-altillo.webp", type: "juego", title: "Listos para la sortija", description: "Los jinetes esperan la largada frente al Altillo Beni."},
+  {file: "ring-racer-jinetes-calle-beni.webp", type: "juego", title: "Jinetes en la calle Beni", description: "La carrera recorre a caballo las calles del centro histórico."},
+  {file: "ring-racer-estatua-plaza.webp", type: "juego", title: "La estatua de la plaza", description: "Vista de la estatua en la plaza 24 de Septiembre."},
+  {file: "ring-racer-catedral-plaza.webp", type: "juego", title: "Catedral desde la plaza", description: "Fachada de la Catedral de San Lorenzo desde la plaza 24 de Septiembre."},
+  {file: "ring-racer-catedral-galerias.webp", type: "juego", title: "Catedral entre las galerías", description: "Vista de la Catedral de San Lorenzo desde las galerías de la calle 24 de Septiembre."},
+  {file: "ring-racer-catedral-interior.webp", type: "juego", title: "Dentro de la catedral", description: "Nave central de la Catedral de San Lorenzo en el recorrido del juego."},
   {file: "altillo-balcon-frente.webp", type: "juego", title: "Balcón frontal del Altillo", description: "Recreación 3D del balcón y sus barandas."},
   {file: "altillo-balcon-lateral.webp", type: "juego", title: "Vista lateral del Altillo", description: "Recreación 3D del corredor y la escalera."},
   {file: "altillo-balcon-acceso.webp", type: "juego", title: "Acceso al balcón", description: "Detalle de la escalera de la recreación 3D."},
