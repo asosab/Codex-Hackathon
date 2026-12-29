@@ -97,4 +97,4 @@ La landing indica que todas las imágenes 3D de los juegos del evento se crearon
 
 ## 2026-12-29 · Juego navideño en 3D
 
-La introducción y la sección sobre la hackathon presentan Ring Racer como un juego navideño en 3D. El texto se revisó con Humanamente y conserva los datos del reto.
+La introducción y la sección sobre la hackathon presentan Ring Racer como un juego navideño en 3D. El texto se revisó con Humanamente y conserva los datos del reto. GitHub Pages publicó el commit c83d22c y el smoke pasó en la raíz y en /es/, a 1280 y 390 píxeles.

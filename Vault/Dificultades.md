@@ -72,3 +72,7 @@ El smoke no pudo acceder al servidor HTTP iniciado en otra sesión de terminal y
 ## 2026-12-29 · DNS bloqueado en las comprobaciones externas
 
 La subida, la consulta de GitHub Actions y el primer smoke público no resolvieron los dominios externos desde el entorno aislado. Los mismos comandos se repitieron con el acceso de red autorizado: el push terminó, Pages completó el despliegue y el smoke público pasó.
+
+## 2026-12-29 · Tripo AI bloquea comprobaciones automatizadas
+
+El sitio oficial de Tripo AI respondió 403 a una solicitud HEAD y mostró un desafío de Cloudflare al abrirlo con Playwright. El dominio `tripo3d.ai` se confirmó como oficial, pero no se tomó el 403 automatizado como señal de que el enlace estuviera roto. La landing verifica la dirección exacta y no intenta eludir el desafío del sitio externo.
