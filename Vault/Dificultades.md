@@ -68,3 +68,7 @@ La descarga por Git quedó esperando y se interrumpió. La consulta de GitHub co
 ## 2026-12-29 · Servidor local aislado de Playwright
 
 El smoke no pudo acceder al servidor HTTP iniciado en otra sesión de terminal y devolvió `ERR_CONNECTION_TIMED_OUT`. Se incorporó la opción `--local` a `tests/landing_smoke.py`; esta opción levanta el servidor dentro del mismo proceso de la prueba y lo cierra al terminar.
+
+## 2026-12-29 · DNS bloqueado en las comprobaciones externas
+
+La subida, la consulta de GitHub Actions y el primer smoke público no resolvieron los dominios externos desde el entorno aislado. Los mismos comandos se repitieron con el acceso de red autorizado: el push terminó, Pages completó el despliegue y el smoke público pasó.

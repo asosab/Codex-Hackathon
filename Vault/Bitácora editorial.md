@@ -81,4 +81,4 @@ La landing 7c8b319 publicó las imágenes del Altillo y pasó la prueba de álbu
 
 ## 2026-12-29 · Enlace a Ring Racer
 
-La portada enlaza el juego publicado desde la acción principal del encabezado. El texto "Jugar Ring Racer" se revisó con Humanamente y se incorporó en la raíz y en /es/.
+La portada enlaza el juego publicado desde la acción principal del encabezado. El texto "Jugar Ring Racer" se revisó con Humanamente y se incorporó en la raíz y en /es/. GitHub Pages publicó el commit dae22d0 y el smoke de producción pasó en ambas rutas, a 1280 y 390 píxeles.

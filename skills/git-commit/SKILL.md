@@ -9,7 +9,7 @@ description: Gestiona commits y subidas de Codex-Hackathon por terminal. Úsala 
 2. Ejecuta las comprobaciones pertinentes al cambio. Revisa que no entren referencias locales, credenciales ni datos privados.
 3. Prepara archivos concretos con `git add -- <archivos>`. Revisa `git diff --cached` antes del commit. Si hay cambios ajenos preparados, no los incluyas.
 4. Crea un commit con un mensaje que describa el cambio. Sube la rama cuando el usuario haya autorizado la publicación y verifica el resultado.
-5. Si Git no resuelve `github.com` en el entorno aislado, usa el acceso de red autorizado de la terminal cuando esté disponible. Comprueba el resultado antes de reintentar. GitHub Desktop queda como alternativa con aceptación del usuario.
+5. Si Git no resuelve `github.com` en el entorno aislado, repite una vez el mismo comando con el acceso de red autorizado. Comprueba el resultado antes de otro intento. GitHub Desktop queda como alternativa con aceptación del usuario.
 
 ## Mejoras del proceso
 

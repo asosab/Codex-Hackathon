@@ -17,3 +17,5 @@ Registra cada fallo en `Vault/Dificultades.md` y actualiza esta habilidad con el
 Para revisar una captura local con un script temporal, comprueba que la función de captura esté definida y verifica que se haya creado la imagen antes de revisarla.
 
 Para probar la landing localmente con el servidor HTTP dentro del mismo proceso, ejecuta `python tests/landing_smoke.py --local`. Ejecuta también `tests/landing_smoke.py` contra la URL pública después de que Pages termine el despliegue.
+
+Si GitHub Actions o el smoke público no resuelven los dominios desde el entorno aislado, repite la misma comprobación con el acceso de red autorizado. No cambies la configuración de Pages por un fallo local de DNS.
